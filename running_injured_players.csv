@@ -2843,21 +2843,141 @@ GAME_DATE,GAME_ID,TEAM_ABBREVIATION,PLAYER_NAME,COMMENT,PLAYER_DPM_SCALED,PCT_OF
 2026-12-07,22601215,GSW,Kristaps Porzingis,Inactive (NBA Inactive Players list),5.1,0.0742
 2026-12-07,22601215,GSW,Gary Payton II,Inactive (NBA Inactive Players list),3.7,0.0539
 2026-12-07,22601215,GSW,Moses Moody,Inactive (NBA Inactive Players list),4.8,0.0699
-2026-12-08,0022601229,ATL,Henri Veesaar,Inactive (NBA Inactive Players list),0.5,0.0091
-2026-12-08,0022601229,ATL,Asa Newell,Inactive (NBA Inactive Players list),3.0,0.0544
-2026-12-08,0022601229,ATL,CJ McCollum,Inactive (NBA Inactive Players list),5.0,0.0907
-2026-12-08,0022601229,ATL,Luguentz Dort,Inactive (NBA Inactive Players list),3.6,0.0653
-2026-12-08,0022601229,ATL,Mouhamed Gueye,Inactive (NBA Inactive Players list),5.0,0.0907
-2026-12-08,0022601229,BOS,Dillon Mitchell,Inactive (NBA Inactive Players list),1.6,0.0224
-2026-12-08,0022601229,BOS,Devin Carter,Inactive (NBA Inactive Players list),3.6,0.0503
-2026-12-08,0022601229,BOS,Amari Williams,Inactive (NBA Inactive Players list),1.6,0.0224
-2026-12-08,0022601230,MEM,Ty Jerome,Inactive (NBA Inactive Players list),6.9,0.1243
-2026-12-08,0022601230,MEM,GG Jackson,Inactive (NBA Inactive Players list),2.5,0.045
-2026-12-08,0022601230,MEM,Cameron Boozer,Inactive (NBA Inactive Players list),1.3,0.0234
-2026-12-08,0022601230,MEM,Karim Lopez,Inactive (NBA Inactive Players list),1.9,0.0342
-2026-12-08,0022601230,MEM,Jerami Grant,Inactive (NBA Inactive Players list),2.8,0.0505
-2026-12-08,0022601230,SAS,Maliq Brown,Inactive (NBA Inactive Players list),1.7,0.0274
-2026-12-08,0022601230,SAS,Luke Kornet,Inactive (NBA Inactive Players list),4.4,0.0709
-2026-12-08,0022601230,SAS,Jayden Quaintance,Inactive (NBA Inactive Players list),0.5,0.0081
-2026-12-08,0022601230,SAS,Ja'Kobi Gillespie,Inactive (NBA Inactive Players list),1.4,0.0225
-2026-12-08,0022601230,SAS,Tobias Harris,Inactive (NBA Inactive Players list),4.8,0.0773
+2026-12-08,22601229,ATL,Henri Veesaar,Inactive (NBA Inactive Players list),0.5,0.0091
+2026-12-08,22601229,ATL,Asa Newell,Inactive (NBA Inactive Players list),3.0,0.0544
+2026-12-08,22601229,ATL,CJ McCollum,Inactive (NBA Inactive Players list),5.0,0.0907
+2026-12-08,22601229,ATL,Luguentz Dort,Inactive (NBA Inactive Players list),3.6,0.0653
+2026-12-08,22601229,ATL,Mouhamed Gueye,Inactive (NBA Inactive Players list),5.0,0.0907
+2026-12-08,22601229,BOS,Dillon Mitchell,Inactive (NBA Inactive Players list),1.6,0.0224
+2026-12-08,22601229,BOS,Devin Carter,Inactive (NBA Inactive Players list),3.6,0.0503
+2026-12-08,22601229,BOS,Amari Williams,Inactive (NBA Inactive Players list),1.6,0.0224
+2026-12-08,22601230,MEM,Ty Jerome,Inactive (NBA Inactive Players list),6.9,0.1243
+2026-12-08,22601230,MEM,GG Jackson,Inactive (NBA Inactive Players list),2.5,0.045
+2026-12-08,22601230,MEM,Cameron Boozer,Inactive (NBA Inactive Players list),1.3,0.0234
+2026-12-08,22601230,MEM,Karim Lopez,Inactive (NBA Inactive Players list),1.9,0.0342
+2026-12-08,22601230,MEM,Jerami Grant,Inactive (NBA Inactive Players list),2.8,0.0505
+2026-12-08,22601230,SAS,Maliq Brown,Inactive (NBA Inactive Players list),1.7,0.0274
+2026-12-08,22601230,SAS,Luke Kornet,Inactive (NBA Inactive Players list),4.4,0.0709
+2026-12-08,22601230,SAS,Jayden Quaintance,Inactive (NBA Inactive Players list),0.5,0.0081
+2026-12-08,22601230,SAS,Ja'Kobi Gillespie,Inactive (NBA Inactive Players list),1.4,0.0225
+2026-12-08,22601230,SAS,Tobias Harris,Inactive (NBA Inactive Players list),4.8,0.0773
+2026-12-10,0022601224,LAL,Luka Doncic,Inactive (NBA Inactive Players list),9.1,0.1458
+2026-12-10,0022601224,LAL,Arthur Kaluma,Inactive (NBA Inactive Players list),1.5,0.024
+2026-12-10,0022601224,LAL,Chris Manon,Inactive (NBA Inactive Players list),2.5,0.0401
+2026-12-10,0022601224,UTA,Josh Green,Inactive (NBA Inactive Players list),4.0,0.0846
+2026-12-10,0022601224,UTA,Harrison Ingram,Inactive (NBA Inactive Players list),2.7,0.0571
+2026-12-10,0022601224,UTA,Jaren Jackson Jr.,Inactive (NBA Inactive Players list),5.2,0.1099
+2026-12-10,0022601224,UTA,Svi Mykhailiuk,Inactive (NBA Inactive Players list),3.5,0.074
+2026-12-10,0022601227,PHI,Jaylen Brown,Inactive (NBA Inactive Players list),6.2,0.102
+2026-12-10,0022601227,PHI,Dean Wade,Inactive (NBA Inactive Players list),4.5,0.074
+2026-12-10,0022601227,PHI,Ariel Hukporti,Inactive (NBA Inactive Players list),2.4,0.0395
+2026-12-10,0022601227,PHI,Caleb Love,Inactive (NBA Inactive Players list),0.7,0.0115
+2026-12-10,0022601227,PHI,Rayan Rupert,Inactive (NBA Inactive Players list),1.2,0.0197
+2026-12-10,0022601227,DET,Ugonna Onyenso,Inactive (NBA Inactive Players list),0.4,0.0062
+2026-12-10,0022601227,DET,Cade Cunningham,Inactive (NBA Inactive Players list),7.6,0.1173
+2026-12-10,0022601227,DET,Jalen Duren,Inactive (NBA Inactive Players list),5.5,0.0849
+2026-12-10,0022601227,DET,Javonte Green,Inactive (NBA Inactive Players list),5.0,0.0772
+2026-12-10,0022601227,DET,Paul Reed,Inactive (NBA Inactive Players list),5.2,0.0802
+2026-12-10,0022601227,DET,Taurean Prince,Inactive (NBA Inactive Players list),2.3,0.0355
+2026-12-10,0022601216,CHA,PJ Hall,Inactive (NBA Inactive Players list),2.6,0.046
+2026-12-10,0022601216,CHA,Michael Ajayi,Inactive (NBA Inactive Players list),1.3,0.023
+2026-12-10,0022601216,CHA,Kon Knueppel,Inactive (NBA Inactive Players list),5.1,0.0903
+2026-12-10,0022601216,CHA,Liam McNeeley,Inactive (NBA Inactive Players list),2.3,0.0407
+2026-12-10,0022601216,CHA,Hannes Steinbach,Inactive (NBA Inactive Players list),0.8,0.0142
+2026-12-10,0022601216,CHA,Kylan Boswell,Inactive (NBA Inactive Players list),1.0,0.0177
+2026-12-10,0022601216,NYK,Tyler Nickel,Inactive (NBA Inactive Players list),1.4,0.0236
+2026-12-10,0022601216,NYK,Jordan Clarkson,Inactive (NBA Inactive Players list),2.3,0.0387
+2026-12-10,0022601216,NYK,OG Anunoby,Inactive (NBA Inactive Players list),7.3,0.1229
+2026-12-10,0022601216,NYK,Jaden Akins,Inactive (NBA Inactive Players list),1.2,0.0202
+2026-12-10,0022601220,MIA,Tre Donaldson,Inactive (NBA Inactive Players list),1.5,0.0274
+2026-12-10,0022601220,MIA,Vladislav Goldin,Inactive (NBA Inactive Players list),0.6,0.011
+2026-12-10,0022601220,CLE,Khalifa Diop,Inactive (NBA Inactive Players list),0.7,0.0128
+2026-12-10,0022601220,CLE,Nae'Qwan Tomlin,Inactive (NBA Inactive Players list),3.5,0.064
+2026-12-10,0022601220,CLE,Craig Porter Jr.,Inactive (NBA Inactive Players list),2.8,0.0512
+2026-12-10,0022601220,CLE,Meleek Thomas,Inactive (NBA Inactive Players list),1.8,0.0329
+2026-12-10,0022601220,CLE,Ernest Udeh Jr.,Inactive (NBA Inactive Players list),0.2,0.0037
+2026-12-10,0022601218,WAS,Jamir Watkins,Inactive (NBA Inactive Players list),3.7,0.086
+2026-12-10,0022601218,WAS,Felix Okpara,Inactive (NBA Inactive Players list),0.2,0.0047
+2026-12-10,0022601218,WAS,Justin Champagnie,Inactive (NBA Inactive Players list),4.5,0.1047
+2026-12-10,0022601218,WAS,Tristan Vukcevic,Inactive (NBA Inactive Players list),4.1,0.0953
+2026-12-10,0022601218,IND,Quenton Jackson,Inactive (NBA Inactive Players list),3.7,0.0628
+2026-12-10,0022601218,IND,Kobe Brown,Inactive (NBA Inactive Players list),2.5,0.0424
+2026-12-10,0022601218,IND,Ben Sheppard,Inactive (NBA Inactive Players list),2.0,0.034
+2026-12-10,0022601218,IND,Johnny Furphy,Inactive (NBA Inactive Players list),3.3,0.056
+2026-12-10,0022601221,MIL,Myles Turner,Inactive (NBA Inactive Players list),4.0,0.086
+2026-12-10,0022601221,MIL,Gary Trent Jr.,Inactive (NBA Inactive Players list),1.4,0.0301
+2026-12-10,0022601221,MIL,Cormac Ryan,Inactive (NBA Inactive Players list),4.1,0.0882
+2026-12-10,0022601221,MIL,Kam Jones,Inactive (NBA Inactive Players list),2.2,0.0473
+2026-12-10,0022601221,TOR,Jaden Bradley,Inactive (NBA Inactive Players list),0.9,0.0143
+2026-12-10,0022601221,TOR,Kawhi Leonard,Inactive (NBA Inactive Players list),9.8,0.1553
+2026-12-10,0022601221,TOR,Trayce Jackson-Davis,Inactive (NBA Inactive Players list),2.6,0.0412
+2026-12-10,0022601221,TOR,Kevin McCullar Jr.,Inactive (NBA Inactive Players list),1.8,0.0285
+2026-12-10,0022601221,TOR,Malachi Smith,Inactive (NBA Inactive Players list),3.1,0.0491
+2026-12-10,0022601228,DAL,Dereck Lively II,Inactive (NBA Inactive Players list),4.8,0.0982
+2026-12-10,0022601228,DAL,Tarik Biberovic,Inactive (NBA Inactive Players list),1.5,0.0307
+2026-12-10,0022601228,DAL,Sergio de Larrea,Inactive (NBA Inactive Players list),1.9,0.0389
+2026-12-10,0022601228,POR,Jrue Holiday,DND - Injury/Illness,4.8,0.0742
+2026-12-10,0022601228,POR,Damian Lillard,DND - Injury/Illness,4.6,0.0711
+2026-12-10,0022601228,POR,Hansen Yang,Inactive (NBA Inactive Players list),1.9,0.0294
+2026-12-10,0022601228,POR,Vit Krejci,Inactive (NBA Inactive Players list),3.3,0.051
+2026-12-10,0022601228,POR,Shaedon Sharpe,Inactive (NBA Inactive Players list),3.9,0.0603
+2026-12-10,0022601217,ORL,Noah Penda,Inactive (NBA Inactive Players list),3.0,0.0509
+2026-12-10,0022601217,ORL,Izaiyah Nelson,Inactive (NBA Inactive Players list),0.7,0.0119
+2026-12-10,0022601217,ORL,Jonathan Isaac,Inactive (NBA Inactive Players list),4.8,0.0815
+2026-12-10,0022601217,ORL,Colin Castleton,Inactive (NBA Inactive Players list),1.3,0.0221
+2026-12-10,0022601217,ORL,Paolo Banchero,Inactive (NBA Inactive Players list),5.0,0.0849
+2026-12-10,0022601217,ORL,Alex Morales,Inactive (NBA Inactive Players list),0.7,0.0119
+2026-12-10,0022601217,CHI,Caleb Wilson,Inactive (NBA Inactive Players list),0.3,0.0074
+2026-12-10,0022601217,CHI,Dailyn Swain,Inactive (NBA Inactive Players list),1.6,0.0392
+2026-12-10,0022601217,CHI,Tobe Awaka,Inactive (NBA Inactive Players list),1.4,0.0343
+2026-12-10,0022601217,CHI,Jordan Hawkins,Inactive (NBA Inactive Players list),0.5,0.0123
+2026-12-10,0022601217,CHI,Jaylin Sellers,Inactive (NBA Inactive Players list),1.3,0.0319
+2026-12-10,0022601219,BKN,Moritz Wagner,Inactive (NBA Inactive Players list),2.5,0.0515
+2026-12-10,0022601219,BKN,Drake Powell,Inactive (NBA Inactive Players list),1.1,0.0227
+2026-12-10,0022601219,BKN,Chaney Johnson,Inactive (NBA Inactive Players list),3.1,0.0639
+2026-12-10,0022601219,BKN,Joshua Jefferson,Inactive (NBA Inactive Players list),1.3,0.0268
+2026-12-10,0022601219,BKN,Nolan Traore,Inactive (NBA Inactive Players list),1.0,0.0206
+2026-12-10,0022601219,BKN,Ben Saraf,Inactive (NBA Inactive Players list),0.9,0.0186
+2026-12-10,0022601219,NOP,Julian Reese,Inactive (NBA Inactive Players list),1.2,0.0261
+2026-12-10,0022601219,NOP,Jaron Pierre Jr.,Inactive (NBA Inactive Players list),1.2,0.0261
+2026-12-10,0022601219,NOP,Malik Dia,Inactive (NBA Inactive Players list),1.3,0.0283
+2026-12-10,0022601219,NOP,Bennedict Mathurin,Inactive (NBA Inactive Players list),2.0,0.0436
+2026-12-10,0022601219,NOP,Karlo Matkovic,Inactive (NBA Inactive Players list),3.7,0.0806
+2026-12-10,0022601219,NOP,AJ Johnson,Inactive (NBA Inactive Players list),0.5,0.0109
+2026-12-10,0022601222,PHX,Luke Kennard,Inactive (NBA Inactive Players list),3.5,0.0631
+2026-12-10,0022601222,PHX,Mark Williams,Inactive (NBA Inactive Players list),3.5,0.0631
+2026-12-10,0022601222,PHX,Drew Timme,Inactive (NBA Inactive Players list),1.7,0.0306
+2026-12-10,0022601222,PHX,Duop Reath,Inactive (NBA Inactive Players list),2.8,0.0505
+2026-12-10,0022601222,OKC,Thomas Sorber,Inactive (NBA Inactive Players list),2.7,0.0377
+2026-12-10,0022601222,OKC,Josh Dix,Inactive (NBA Inactive Players list),1.6,0.0223
+2026-12-10,0022601222,OKC,Cason Wallace,Inactive (NBA Inactive Players list),5.8,0.081
+2026-12-10,0022601222,OKC,Jalen Williams,Inactive (NBA Inactive Players list),5.7,0.0796
+2026-12-10,0022601222,OKC,Jaylin Williams,Inactive (NBA Inactive Players list),4.3,0.0601
+2026-12-10,0022601222,OKC,Chet Holmgren,Inactive (NBA Inactive Players list),7.8,0.1089
+2026-12-10,0022601225,SAC,Zach LaVine,Inactive (NBA Inactive Players list),1.7,0.0466
+2026-12-10,0022601225,SAC,Ben Simmons,Inactive (NBA Inactive Players list),3.2,0.0877
+2026-12-10,0022601225,SAC,Jonathan Mogbo,Inactive (NBA Inactive Players list),2.9,0.0795
+2026-12-10,0022601225,MIN,Joan Beringer,DND - Injury/Illness,3.4,0.0578
+2026-12-10,0022601225,MIN,Rocco Zikarsky,Inactive (NBA Inactive Players list),3.2,0.0544
+2026-12-10,0022601225,MIN,Donte DiVincenzo,Inactive (NBA Inactive Players list),5.3,0.0901
+2026-12-10,0022601225,MIN,Anthony Edwards,Inactive (NBA Inactive Players list),8.9,0.1514
+2026-12-10,0022601225,MIN,LaMelo Ball,Inactive (NBA Inactive Players list),7.0,0.119
+2026-12-10,0022601225,MIN,Jaylen Clark,Inactive (NBA Inactive Players list),3.6,0.0612
+2026-12-10,0022601223,GSW,Draymond Green,DND - Injury/Illness,3.7,0.0539
+2026-12-10,0022601223,GSW,De'Anthony Melton,DND - Injury/Illness,4.6,0.067
+2026-12-10,0022601223,GSW,Graham Ike,Inactive (NBA Inactive Players list),0.9,0.0131
+2026-12-10,0022601223,GSW,Jimmy Butler III,Inactive (NBA Inactive Players list),5.7,0.083
+2026-12-10,0022601223,GSW,Kristaps Porzingis,Inactive (NBA Inactive Players list),5.1,0.0742
+2026-12-10,0022601223,GSW,Moses Moody,Inactive (NBA Inactive Players list),4.8,0.0699
+2026-12-10,0022601223,DEN,Cam Whitmore,Inactive (NBA Inactive Players list),2.6,0.0424
+2026-12-10,0022601223,DEN,DaRon Holmes II,Inactive (NBA Inactive Players list),4.3,0.0701
+2026-12-10,0022601223,DEN,Spencer Jones,Inactive (NBA Inactive Players list),2.5,0.0408
+2026-12-10,0022601223,DEN,Bryce Hopkins,Inactive (NBA Inactive Players list),1.4,0.0228
+2026-12-10,0022601226,LAC,Bradley Beal,Inactive (NBA Inactive Players list),2.1,0.0378
+2026-12-10,0022601226,LAC,Jordan Miller,Inactive (NBA Inactive Players list),4.1,0.0737
+2026-12-10,0022601226,LAC,Cam Christie,Inactive (NBA Inactive Players list),1.5,0.027
+2026-12-10,0022601226,LAC,Yanic Konan Niederhauser,Inactive (NBA Inactive Players list),2.7,0.0486
+2026-12-10,0022601226,LAC,Nick Martinelli,Inactive (NBA Inactive Players list),1.3,0.0234
+2026-12-10,0022601226,HOU,Quadir Copeland,Inactive (NBA Inactive Players list),1.6,0.0219
+2026-12-10,0022601226,HOU,Julian Phillips,Inactive (NBA Inactive Players list),3.4,0.0466
+2026-12-10,0022601226,HOU,Oscar Tshiebwe,Inactive (NBA Inactive Players list),5.0,0.0685
